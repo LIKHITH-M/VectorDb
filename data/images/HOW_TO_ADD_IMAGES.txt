@@ -1,0 +1,26 @@
+HOW TO ADD SAMPLE IMAGES
+==========================
+
+Place 4-8 sample images (.jpg, .jpeg, .png, .webp, or .bmp) directly in this
+folder (`data/images/`), using descriptive filenames prefixed by category:
+
+  animals_dog.jpg
+  animals_cat.jpg
+  vehicles_electric_car.jpg
+  vehicles_bicycle.jpg
+  nature_mountain_lake.jpg
+  nature_forest_waterfall.jpg
+  technology_laptop_code.jpg
+  technology_smartphone.jpg
+
+Where to get free images (no attribution issues for local learning):
+  - Unsplash (https://unsplash.com)
+  - Pexels (https://www.pexels.com)
+  - Pixabay (https://pixabay.com)
+
+Once copied here:
+  1. Start the Streamlit app (`streamlit run app.py`).
+  2. Open "Add Data" -> "Load Sample Dataset".
+  3. Click "Load Sample Images".
+
+You can also upload images one by one via "Add Data" -> "Add Image".

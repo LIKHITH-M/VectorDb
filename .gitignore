@@ -1,0 +1,33 @@
+# Secrets and environment files
+.env
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Persistent ChromaDB local database files
+chroma_db/*
+!chroma_db/.gitkeep
+
+# User-uploaded images (keep instructions file and starter sample images)
+data/images/*
+!data/images/HOW_TO_ADD_IMAGES.txt
+!data/images/animals_elephants.jpg
+!data/images/animals_golden_retriever.jpg
+!data/images/animals_sea_turtle.jpg
+!data/images/animals_tabby_cat.jpg
+!data/images/food_espresso_coffee.jpg
+!data/images/nature_desert_dunes.jpg
+!data/images/nature_forest_waterfall.jpg
+!data/images/nature_mountain_lake.jpg
+!data/images/nature_northern_lights.jpg
+!data/images/technology_laptop_code.jpg
+!data/images/vehicles_bicycle.jpg
+!data/images/vehicles_electric_car.jpg
+!data/images/vehicles_helicopter.jpg
+
+# OS / Editor metadata
+.DS_Store
+Thumbs.db
